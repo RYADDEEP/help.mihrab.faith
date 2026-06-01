@@ -1,0 +1,72 @@
+{
+  "Help_Site_Title": "Mihrab",
+  "Help_Site_Subtitle": "Msaada na Mwongozo wa Mtumiaji",
+  "Help_Lang_Label": "Lugha",
+  "Help_Footer_Note": "Ibada kwanza.",
+
+  "Help_Nav_Home": "Nyumbani",
+  "Help_Nav_Getting": "Kuanza",
+  "Help_Nav_Prayer": "Nyakati za Swala",
+  "Help_Nav_Quran": "Qur’ani",
+  "Help_Nav_Adhkar": "Adhkari",
+  "Help_Nav_Qibla": "Kibla na Tasbihi",
+  "Help_Nav_Premium": "Premium",
+
+  "Help_Prev": "Iliyotangulia",
+  "Help_Next": "Inayofuata",
+
+  "Help_Ayah_Meaning": "Na ukumbushe, kwani ukumbusho huwafaa Waumini.",
+  "Help_Ayah_Ref": "Qur’ani 51:55",
+
+  "Help_Home_Heading": "Mihrab",
+  "Help_Home_P1": "*Mihrab* ni kishimo ndani ya msikiti kinachoonyesha upande wa Swala — mahali tulivu ambapo mja husimama kumkabili Mola wake. Tuliipa programu jina hili kwa sababu hicho ndicho tunatumai itakuwa kwako: mahali padogo, imara, panapourudisha mchana wako kwenye Swala.",
+  "Help_Home_P2": "Mihrab huziweka Swala zako tano mbele yako, huiweka Qur’ani mkononi mwako, hukuelekeza kwenye Kibla, na huzihifadhi karibu dhikri za asubuhi na jioni — kwa utulivu, kwa uzuri, bila kelele.",
+  "Help_Home_P3": "**Ibada kwanza.** Mihrab imeundwa ili teknolojia ibaki nyuma na ibada ibaki mbele. Hakuna fujo, hakuna shinikizo, hakuna hila za kukufanya uendelee kusogeza. Ni mwenza mpole tu kwa maisha ya Swala.",
+  "Help_Home_P4": "**Hukumbusha kwa maneno, kamwe si kwa nguvu.** Mihrab haitanyamazisha kamwe simu yako, haitakufunga nje, wala haitachunguza mchana wako. Ukumbusho hutolewa; unalofanya nao ni baina yako na Allah.",
+  "Help_Home_P5": "Mihrab pia hukuletea kila siku Jina zuri la Allah la kulitafakari, dua ya kila siku, na kalenda ya Kihijri — viguso vidogo vya kuihifadhi dhikri karibu.",
+
+  "Help_Getting_Heading": "Kuanza",
+  "Help_Getting_Sub": "Fungua Mihrab na uweke siku yako ya Swala.",
+  "Help_Getting_Step1": "**Hatua ya 1 — Ruhusu eneo.** Fungua Mihrab na uruhusu ufikiaji wa eneo lako, ili nyakati zako za Swala zilingane sawasawa na ulipo.",
+  "Help_Getting_Step2": "**Hatua ya 2 — Chagua njia yako ya kukokotoa.** Weka njia ya kukokotoa inayotumiwa na jamii yako, na madhhabu yako ya kifiqhi kwa Alasiri — Kawaida (Shafi’i) au Hanafi.",
+  "Help_Getting_Step3": "**Hatua ya 3 — Ukurasa wako wa Swala.** Ndivyo hivyo. Skrini yako ya nyumbani sasa inaonyesha Swala inayofuata, kihesabu cha kurudi nyuma, na siku yako yote.",
+
+  "Help_Prayer_Heading": "Nyakati za Swala",
+  "Help_Prayer_Sub": "Swala zako tano za kila siku, daima mbele yako.",
+  "Help_Prayer_Intro": "Mihrab huziweka Alfajiri, Adhuhuri, Alasiri, Magharibi na Isha mbele yako, pamoja na wakati kila moja inapoanza.",
+  "Help_Prayer_Step1": "**Hatua ya 1 — Swala zote tano.** Skrini yako ya Swala huorodhesha kila Swala na wakati wake.",
+  "Help_Prayer_Step2": "**Hatua ya 2 — Kihesabu hadi inayofuata.** Juu, kihesabu cha kurudi nyuma huonyesha muda uliobaki hadi Swala inayofuata — ili usishtukizwe kamwe.",
+
+  "Help_Quran_Heading": "Qur’ani",
+  "Help_Quran_Sub": "Soma na usikilize Kitabu cha Allah.",
+  "Help_Quran_Step1": "**Hatua ya 1 — Vinjari sura.** Fungua Qur’ani na uvinjari sura zote 114.",
+  "Help_Quran_Step2": "**Hatua ya 2 — Soma na usikilize.** Gusa sura ili kufungua kisomeo. Bonyeza cheza ili kusikiliza, na uwashe tafsiri kwa lugha yako kando ya Kiarabu.",
+  "Help_Quran_Step3": "**Hatua ya 3 — Chagua qari.** Gusa jina la qari ili kuchagua sauti. Maqari watatu wapendwa — Mishary Alafasy, Abdul Basit, na As-Sudais — wanapatikana bure; maktaba kamili ya maqari kumi na nane hufunguka na Premium.",
+
+  "Help_Adhkar_Heading": "Adhkari (Awrad)",
+  "Help_Adhkar_Sub": "Hifadhi karibu dhikri za asubuhi na jioni.",
+  "Help_Adhkar_Step1": "**Hatua ya 1 — Adhkari za asubuhi.** Fungua Awrad za Asubuhi na usome dhikri zilizotokana na vyanzo sahihi.",
+  "Help_Adhkar_Step2": "**Hatua ya 2 — Adhkari za jioni.** Jioni, fungua Awrad za Jioni kwa njia ile ile.",
+  "Help_Adhkar_Note": "Asubuhi na jioni ni bure. Premium hufungua mkusanyiko kamili wa Awrad.",
+
+  "Help_Qibla_Heading": "Kibla na Tasbihi",
+  "Help_Qibla_Sub": "Elekea upande sahihi, na uhesabu dhikri yako.",
+  "Help_Qibla_Step1": "**Hatua ya 1 — Tafuta Kibla.** Fungua Kibla, shika simu yako kwa mlalo, na dira itakuelekeza kwenye Al-Kaaba mjini Makka.",
+  "Help_Qibla_Step2": "**Hatua ya 2 — Hesabu kwa Tasbihi.** Fungua kihesabu cha Tasbihi, gusa ili kuhesabu dhikri yako, na uweke upya unapomaliza mzunguko.",
+
+  "Help_Premium_Heading": "Mihrab Premium",
+  "Help_Premium_Sub": "Usajili wa hiari unaoongeza kina cha matumizi.",
+  "Help_Premium_Intro": "Kila kitu hapo juu ni bure. Premium huongeza kina kwa wanaotaka:",
+  "Help_Premium_F1": "**Maktaba kamili ya maqari** — maqari wote kumi na nane",
+  "Help_Premium_F2": "**Majina 99 kamili** — vinjari na soma kila jina",
+  "Help_Premium_F3": "**Kila mkusanyiko wa Awrad** — seti kamili ya dhikri za kila siku",
+  "Help_Premium_F4": "**Bila matangazo** — programu safi, isiyo na vikengeushi",
+  "Help_Premium_F5": "**Mandhari ya kipekee** — mionekano mizuri ya kuifanya Mihrab kuwa yako",
+  "Help_Premium_F6": "**Sauti sita za adhana** — chagua wito wa Swala unaoupenda",
+  "Help_Premium_F7": "**Arifa mahiri** — vikumbusho vya Swala vilivyofikiriwa kwa makini",
+  "Help_Premium_F8": "**Arifa ya mtetemo** — gusa tulivu wakati sauti haifai",
+  "Help_Premium_F9": "**Alamisho zisizo na kikomo** — hifadhi kila aya unayotaka kuirudia",
+  "Help_Premium_F10": "**Usawazishaji wa wingu** — beba mipangilio na alamisho zako baina ya simu zako",
+  "Help_Premium_Step1": "**Hatua ya 1 — Ona kilichomo.** Fungua Pata Premium ili kupitia kila kitu kinachoongezwa na usajili.",
+  "Help_Premium_Step2": "**Hatua ya 2 — Chagua mpango wako.** Jisajili moja kwa moja ndani ya programu — **$4.99/mwezi** au **$24.99/mwaka**."
+}

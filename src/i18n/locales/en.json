@@ -1,0 +1,72 @@
+{
+  "Help_Site_Title": "Mihrab",
+  "Help_Site_Subtitle": "Help & User Guide",
+  "Help_Lang_Label": "Language",
+  "Help_Footer_Note": "Worship comes first.",
+
+  "Help_Nav_Home": "Home",
+  "Help_Nav_Getting": "Getting Started",
+  "Help_Nav_Prayer": "Prayer Times",
+  "Help_Nav_Quran": "The Qur’an",
+  "Help_Nav_Adhkar": "Adhkar",
+  "Help_Nav_Qibla": "Qibla & Tasbih",
+  "Help_Nav_Premium": "Premium",
+
+  "Help_Prev": "Previous",
+  "Help_Next": "Next",
+
+  "Help_Ayah_Meaning": "And remind, for indeed the reminder benefits the believers.",
+  "Help_Ayah_Ref": "Qur’an 51:55",
+
+  "Help_Home_Heading": "Mihrab",
+  "Help_Home_P1": "The *mihrab* is the niche in a mosque that marks the direction of prayer — the quiet place a worshipper stands to face their Lord. We named the app for it because that is what we hope it becomes for you: a small, steady place that turns your day back toward prayer.",
+  "Help_Home_P2": "Mihrab keeps your five prayers in view, holds the Qur’an in your hand, points you to the Qibla, and keeps the morning and evening remembrances close — calmly, beautifully, without noise.",
+  "Help_Home_P3": "**Worship comes first.** Mihrab is built so the technology stays in the background and the worship stays in front. No clutter, no pressure, no tricks to keep you scrolling. Just a gentle companion for a life of prayer.",
+  "Help_Home_P4": "**It reminds with words, never force.** Mihrab will never silence your phone, lock you out, or police your day. A reminder is offered; what you do with it is between you and Allah.",
+  "Help_Home_P5": "Mihrab also brings you a beautiful Name of Allah to reflect on each day, a daily dua, and the Hijri calendar — small touches to keep remembrance close.",
+
+  "Help_Getting_Heading": "Getting Started",
+  "Help_Getting_Sub": "Open Mihrab and set up your prayer day.",
+  "Help_Getting_Step1": "**Step 1 — Allow location.** Open Mihrab and allow location, so your prayer times match exactly where you are.",
+  "Help_Getting_Step2": "**Step 2 — Choose your calculation method.** Set the calculation method your community uses, and your Asr juristic school — Standard (Shāfiʿī) or Hanafi.",
+  "Help_Getting_Step3": "**Step 3 — Your prayer home.** That’s it. Your home screen now shows the next prayer, a countdown, and your full day laid out.",
+
+  "Help_Prayer_Heading": "Prayer Times",
+  "Help_Prayer_Sub": "Your five daily prayers, always in view.",
+  "Help_Prayer_Intro": "Mihrab keeps Fajr, Dhuhr, Asr, Maghrib, and Isha in front of you, with the moment each one begins.",
+  "Help_Prayer_Step1": "**Step 1 — All five prayers.** Your prayer screen lists each prayer with its time.",
+  "Help_Prayer_Step2": "**Step 2 — Countdown to the next.** At the top, a countdown shows how long until the next prayer — so you’re never caught unaware.",
+
+  "Help_Quran_Heading": "The Qur’an",
+  "Help_Quran_Sub": "Read and listen to the Book of Allah.",
+  "Help_Quran_Step1": "**Step 1 — Browse the surahs.** Open the Qur’an and browse all 114 surahs.",
+  "Help_Quran_Step2": "**Step 2 — Read and listen.** Tap a surah to open the reader. Press play to listen, and turn on a translation in your language alongside the Arabic.",
+  "Help_Quran_Step3": "**Step 3 — Choose a reciter.** Tap the reciter name to pick a voice. Three beloved reciters — Mishary Alafasy, Abdul Basit, and As-Sudais — come free; the full library of eighteen opens with Premium.",
+
+  "Help_Adhkar_Heading": "Adhkar (Awrad)",
+  "Help_Adhkar_Sub": "Keep the morning and evening remembrances close.",
+  "Help_Adhkar_Step1": "**Step 1 — Morning adhkar.** Open the Morning Awrad and read through the remembrances, drawn from authentic sources.",
+  "Help_Adhkar_Step2": "**Step 2 — Evening adhkar.** In the evening, open the Evening Awrad the same way.",
+  "Help_Adhkar_Note": "Morning and evening are free. Premium opens the full set of Awrad collections.",
+
+  "Help_Qibla_Heading": "Qibla & Tasbih",
+  "Help_Qibla_Sub": "Face the right direction, and count your dhikr.",
+  "Help_Qibla_Step1": "**Step 1 — Find the Qibla.** Open Qibla, hold your phone flat, and the compass turns you toward the Kaaba in Makkah.",
+  "Help_Qibla_Step2": "**Step 2 — Count with the Tasbih.** Open the Tasbih counter, tap to count your dhikr, and reset when you finish a round.",
+
+  "Help_Premium_Heading": "Mihrab Premium",
+  "Help_Premium_Sub": "An optional subscription that deepens the experience.",
+  "Help_Premium_Intro": "Everything above is free. Premium adds depth for those who want it:",
+  "Help_Premium_F1": "**The full reciter library** — all eighteen reciters",
+  "Help_Premium_F2": "**The complete 99 Names** — browse and study every name",
+  "Help_Premium_F3": "**Every Awrad collection** — the full set of daily remembrances",
+  "Help_Premium_F4": "**Ad-free** — a clean, distraction-free app",
+  "Help_Premium_F5": "**Exclusive themes** — beautiful looks to make Mihrab yours",
+  "Help_Premium_F6": "**Six adhan voices** — choose the call to prayer you love",
+  "Help_Premium_F7": "**Smart notifications** — thoughtful prayer reminders",
+  "Help_Premium_F8": "**Vibrate alert** — a quiet nudge when sound isn’t right",
+  "Help_Premium_F9": "**Unlimited bookmarks** — save every ayah you want to return to",
+  "Help_Premium_F10": "**Cloud sync** — carry your settings and bookmarks across your phones",
+  "Help_Premium_Step1": "**Step 1 — See what’s included.** Open Get Premium to review everything a subscription adds.",
+  "Help_Premium_Step2": "**Step 2 — Choose your plan.** Subscribe right inside the app — **$4.99/month** or **$24.99/year**."
+}

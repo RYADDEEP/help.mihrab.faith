@@ -1,0 +1,72 @@
+{
+  "Help_Site_Title": "Mihrab",
+  "Help_Site_Subtitle": "Yardım ve Kullanım Kılavuzu",
+  "Help_Lang_Label": "Dil",
+  "Help_Footer_Note": "Önce ibadet.",
+
+  "Help_Nav_Home": "Ana Sayfa",
+  "Help_Nav_Getting": "Başlangıç",
+  "Help_Nav_Prayer": "Namaz Vakitleri",
+  "Help_Nav_Quran": "Kur’an",
+  "Help_Nav_Adhkar": "Zikirler",
+  "Help_Nav_Qibla": "Kıble ve Tesbih",
+  "Help_Nav_Premium": "Premium",
+
+  "Help_Prev": "Önceki",
+  "Help_Next": "Sonraki",
+
+  "Help_Ayah_Meaning": "Sen yine de öğüt ver. Çünkü öğüt mü’minlere fayda verir.",
+  "Help_Ayah_Ref": "Kur’an 51:55",
+
+  "Help_Home_Heading": "Mihrab",
+  "Help_Home_P1": "*Mihrab*, bir camide namaz yönünü gösteren niştir — kulun Rabbine yönelmek için durduğu o sakin yer. Uygulamaya bu adı verdik, çünkü sizin için olmasını umduğumuz şey tam da budur: gününüzü yeniden namaza döndüren, küçük ve sağlam bir yer.",
+  "Help_Home_P2": "Mihrab beş vakit namazınızı gözünüzün önünde tutar, Kur’an’ı elinize verir, sizi Kıble’ye yöneltir ve sabah akşam zikirlerini yakın tutar — sakince, güzelce, gürültüsüzce.",
+  "Help_Home_P3": "**Önce ibadet.** Mihrab, teknoloji arka planda, ibadet ön planda kalsın diye tasarlandı. Karmaşa yok, baskı yok, sizi kaydırmaya devam ettirecek hileler yok. Sadece namazla dolu bir hayat için nazik bir yoldaş.",
+  "Help_Home_P4": "**Sözle hatırlatır, asla zorla değil.** Mihrab telefonunuzu asla susturmaz, sizi kilitlemez, gününüzü denetlemez. Bir hatırlatma sunulur; onunla ne yapacağınız sizinle Allah arasındadır.",
+  "Help_Home_P5": "Mihrab ayrıca her gün üzerinde düşünmeniz için Allah’ın güzel bir ismini, günlük bir duayı ve Hicrî takvimi de getirir — zikri yakın tutan küçük dokunuşlar.",
+
+  "Help_Getting_Heading": "Başlangıç",
+  "Help_Getting_Sub": "Mihrab’ı açın ve namaz gününüzü ayarlayın.",
+  "Help_Getting_Step1": "**Adım 1 — Konuma izin verin.** Mihrab’ı açın ve konuma izin verin, böylece namaz vakitleriniz bulunduğunuz yerle tam olarak eşleşsin.",
+  "Help_Getting_Step2": "**Adım 2 — Hesaplama yönteminizi seçin.** Topluluğunuzun kullandığı hesaplama yöntemini ve İkindi için fıkhî mezhebinizi ayarlayın — Standart (Şâfiî) veya Hanefî.",
+  "Help_Getting_Step3": "**Adım 3 — Namaz ana sayfanız.** Hepsi bu. Ana ekranınız artık sıradaki namazı, bir geri sayımı ve gününüzün tamamını gösteriyor.",
+
+  "Help_Prayer_Heading": "Namaz Vakitleri",
+  "Help_Prayer_Sub": "Beş vakit namazınız, her zaman gözünüzün önünde.",
+  "Help_Prayer_Intro": "Mihrab; Sabah, Öğle, İkindi, Akşam ve Yatsı’yı, her birinin başladığı anla birlikte önünüzde tutar.",
+  "Help_Prayer_Step1": "**Adım 1 — Beş vakit namaz.** Namaz ekranınız her namazı vaktiyle birlikte listeler.",
+  "Help_Prayer_Step2": "**Adım 2 — Sıradakine geri sayım.** Üstte bir geri sayım, sıradaki namaza ne kadar kaldığını gösterir — böylece asla hazırlıksız yakalanmazsınız.",
+
+  "Help_Quran_Heading": "Kur’an",
+  "Help_Quran_Sub": "Allah’ın Kitabı’nı okuyun ve dinleyin.",
+  "Help_Quran_Step1": "**Adım 1 — Surelere göz atın.** Kur’an’ı açın ve 114 surenin tamamına göz atın.",
+  "Help_Quran_Step2": "**Adım 2 — Okuyun ve dinleyin.** Okuyucuyu açmak için bir sureye dokunun. Dinlemek için oynat’a basın ve Arapçanın yanında kendi dilinizde bir meal açın.",
+  "Help_Quran_Step3": "**Adım 3 — Bir kâri seçin.** Bir ses seçmek için kâri adına dokunun. Üç sevilen kâri — Mishary Alafasy, Abdul Basit ve Sudeys — ücretsizdir; on sekiz kârilik tam kütüphane Premium ile açılır.",
+
+  "Help_Adhkar_Heading": "Zikirler (Evrad)",
+  "Help_Adhkar_Sub": "Sabah ve akşam zikirlerini yakın tutun.",
+  "Help_Adhkar_Step1": "**Adım 1 — Sabah zikirleri.** Sabah Evrad’ını açın ve sahih kaynaklardan alınan zikirleri okuyun.",
+  "Help_Adhkar_Step2": "**Adım 2 — Akşam zikirleri.** Akşam, Akşam Evrad’ını aynı şekilde açın.",
+  "Help_Adhkar_Note": "Sabah ve akşam ücretsizdir. Premium, Evrad koleksiyonlarının tamamını açar.",
+
+  "Help_Qibla_Heading": "Kıble ve Tesbih",
+  "Help_Qibla_Sub": "Doğru yöne dönün ve zikrinizi sayın.",
+  "Help_Qibla_Step1": "**Adım 1 — Kıble’yi bulun.** Kıble’yi açın, telefonunuzu düz tutun; pusula sizi Mekke’deki Kâbe’ye doğru döndürür.",
+  "Help_Qibla_Step2": "**Adım 2 — Tesbih ile sayın.** Tesbih sayacını açın, zikrinizi saymak için dokunun ve bir turu bitirdiğinizde sıfırlayın.",
+
+  "Help_Premium_Heading": "Mihrab Premium",
+  "Help_Premium_Sub": "Deneyimi derinleştiren isteğe bağlı bir abonelik.",
+  "Help_Premium_Intro": "Yukarıdaki her şey ücretsizdir. Premium, isteyenler için derinlik katar:",
+  "Help_Premium_F1": "**Tam kâri kütüphanesi** — on sekiz kârinin tamamı",
+  "Help_Premium_F2": "**Eksiksiz 99 İsim** — her ismi inceleyin ve öğrenin",
+  "Help_Premium_F3": "**Her Evrad koleksiyonu** — günlük zikirlerin tam seti",
+  "Help_Premium_F4": "**Reklamsız** — temiz, dikkat dağıtmayan bir uygulama",
+  "Help_Premium_F5": "**Özel temalar** — Mihrab’ı sizin yapan güzel görünümler",
+  "Help_Premium_F6": "**Altı ezan sesi** — sevdiğiniz ezanı seçin",
+  "Help_Premium_F7": "**Akıllı bildirimler** — özenli namaz hatırlatmaları",
+  "Help_Premium_F8": "**Titreşim uyarısı** — sesin uygun olmadığı anlarda sessiz bir dürtü",
+  "Help_Premium_F9": "**Sınırsız yer imi** — dönmek istediğiniz her ayeti kaydedin",
+  "Help_Premium_F10": "**Bulut eşitleme** — ayarlarınızı ve yer imlerinizi telefonlarınız arasında taşıyın",
+  "Help_Premium_Step1": "**Adım 1 — Nelerin dahil olduğunu görün.** Bir aboneliğin eklediği her şeyi gözden geçirmek için Premium’a Geç’i açın.",
+  "Help_Premium_Step2": "**Adım 2 — Planınızı seçin.** Doğrudan uygulama içinden abone olun — **$4.99/ay** veya **$24.99/yıl**."
+}

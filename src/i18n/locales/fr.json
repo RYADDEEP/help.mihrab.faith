@@ -1,0 +1,72 @@
+{
+  "Help_Site_Title": "Mihrab",
+  "Help_Site_Subtitle": "Aide et guide d’utilisation",
+  "Help_Lang_Label": "Langue",
+  "Help_Footer_Note": "L’adoration avant tout.",
+
+  "Help_Nav_Home": "Accueil",
+  "Help_Nav_Getting": "Premiers pas",
+  "Help_Nav_Prayer": "Heures de prière",
+  "Help_Nav_Quran": "Le Coran",
+  "Help_Nav_Adhkar": "Adhkar",
+  "Help_Nav_Qibla": "Qibla et Tasbih",
+  "Help_Nav_Premium": "Premium",
+
+  "Help_Prev": "Précédent",
+  "Help_Next": "Suivant",
+
+  "Help_Ayah_Meaning": "Et rappelle; car le rappel profite aux croyants.",
+  "Help_Ayah_Ref": "Coran 51:55",
+
+  "Help_Home_Heading": "Mihrab",
+  "Help_Home_P1": "Le *mihrab* est la niche d’une mosquée qui indique la direction de la prière — l’endroit paisible où le fidèle se tient pour faire face à son Seigneur. Nous avons donné son nom à l’application, car c’est ce que nous espérons qu’elle devienne pour vous : un petit lieu, stable, qui ramène votre journée vers la prière.",
+  "Help_Home_P2": "Mihrab garde vos cinq prières en vue, met le Coran entre vos mains, vous oriente vers la Qibla et garde proches les rappels du matin et du soir — avec calme, avec beauté, sans bruit.",
+  "Help_Home_P3": "**L’adoration avant tout.** Mihrab est conçu pour que la technologie reste en arrière-plan et que l’adoration reste au premier plan. Pas d’encombrement, pas de pression, aucune astuce pour vous faire défiler sans fin. Juste un compagnon doux pour une vie de prière.",
+  "Help_Home_P4": "**Il rappelle par les mots, jamais par la force.** Mihrab ne mettra jamais votre téléphone en silence, ne vous verrouillera pas, ne surveillera pas votre journée. Un rappel est offert ; ce que vous en faites est entre vous et Allah.",
+  "Help_Home_P5": "Mihrab vous apporte aussi chaque jour un beau Nom d’Allah à méditer, une invocation quotidienne et le calendrier hégirien — de petites touches pour garder le rappel tout proche.",
+
+  "Help_Getting_Heading": "Premiers pas",
+  "Help_Getting_Sub": "Ouvrez Mihrab et configurez votre journée de prière.",
+  "Help_Getting_Step1": "**Étape 1 — Autorisez la localisation.** Ouvrez Mihrab et autorisez la localisation, afin que vos heures de prière correspondent exactement à l’endroit où vous êtes.",
+  "Help_Getting_Step2": "**Étape 2 — Choisissez votre méthode de calcul.** Définissez la méthode de calcul utilisée par votre communauté, ainsi que votre école juridique pour le Asr — Standard (Chaféite) ou Hanafite.",
+  "Help_Getting_Step3": "**Étape 3 — Votre accueil de prière.** C’est tout. Votre écran d’accueil affiche désormais la prochaine prière, un compte à rebours et toute votre journée.",
+
+  "Help_Prayer_Heading": "Heures de prière",
+  "Help_Prayer_Sub": "Vos cinq prières quotidiennes, toujours en vue.",
+  "Help_Prayer_Intro": "Mihrab garde devant vous Fajr, Dhuhr, Asr, Maghrib et Isha, avec l’instant où chacune commence.",
+  "Help_Prayer_Step1": "**Étape 1 — Les cinq prières.** Votre écran de prière liste chaque prière avec son heure.",
+  "Help_Prayer_Step2": "**Étape 2 — Compte à rebours vers la suivante.** En haut, un compte à rebours indique le temps restant avant la prochaine prière — pour ne jamais être pris au dépourvu.",
+
+  "Help_Quran_Heading": "Le Coran",
+  "Help_Quran_Sub": "Lisez et écoutez le Livre d’Allah.",
+  "Help_Quran_Step1": "**Étape 1 — Parcourez les sourates.** Ouvrez le Coran et parcourez les 114 sourates.",
+  "Help_Quran_Step2": "**Étape 2 — Lisez et écoutez.** Touchez une sourate pour ouvrir le lecteur. Appuyez sur lecture pour écouter, et activez une traduction dans votre langue à côté de l’arabe.",
+  "Help_Quran_Step3": "**Étape 3 — Choisissez un récitateur.** Touchez le nom du récitateur pour choisir une voix. Trois récitateurs bien-aimés — Mishary Alafasy, Abdul Basit et As-Soudais — sont gratuits ; la bibliothèque complète de dix-huit s’ouvre avec Premium.",
+
+  "Help_Adhkar_Heading": "Adhkar (Awrad)",
+  "Help_Adhkar_Sub": "Gardez proches les rappels du matin et du soir.",
+  "Help_Adhkar_Step1": "**Étape 1 — Adhkar du matin.** Ouvrez les Awrad du matin et lisez les rappels, puisés dans des sources authentiques.",
+  "Help_Adhkar_Step2": "**Étape 2 — Adhkar du soir.** Le soir, ouvrez les Awrad du soir de la même manière.",
+  "Help_Adhkar_Note": "Le matin et le soir sont gratuits. Premium ouvre l’ensemble complet des collections d’Awrad.",
+
+  "Help_Qibla_Heading": "Qibla et Tasbih",
+  "Help_Qibla_Sub": "Tournez-vous dans la bonne direction, et comptez votre dhikr.",
+  "Help_Qibla_Step1": "**Étape 1 — Trouvez la Qibla.** Ouvrez Qibla, tenez votre téléphone à plat, et la boussole vous oriente vers la Kaaba à La Mecque.",
+  "Help_Qibla_Step2": "**Étape 2 — Comptez avec le Tasbih.** Ouvrez le compteur Tasbih, touchez pour compter votre dhikr, et réinitialisez à la fin d’un tour.",
+
+  "Help_Premium_Heading": "Mihrab Premium",
+  "Help_Premium_Sub": "Un abonnement facultatif qui approfondit l’expérience.",
+  "Help_Premium_Intro": "Tout ce qui précède est gratuit. Premium ajoute de la profondeur pour qui le souhaite :",
+  "Help_Premium_F1": "**La bibliothèque complète de récitateurs** — les dix-huit récitateurs",
+  "Help_Premium_F2": "**Les 99 Noms au complet** — parcourez et étudiez chaque nom",
+  "Help_Premium_F3": "**Toutes les collections d’Awrad** — l’ensemble complet des rappels quotidiens",
+  "Help_Premium_F4": "**Sans publicité** — une application propre, sans distraction",
+  "Help_Premium_F5": "**Thèmes exclusifs** — de beaux styles pour faire de Mihrab le vôtre",
+  "Help_Premium_F6": "**Six voix d’adhan** — choisissez l’appel à la prière que vous aimez",
+  "Help_Premium_F7": "**Notifications intelligentes** — des rappels de prière pensés avec soin",
+  "Help_Premium_F8": "**Alerte par vibration** — un signal discret quand le son ne convient pas",
+  "Help_Premium_F9": "**Signets illimités** — enregistrez chaque verset que vous voulez retrouver",
+  "Help_Premium_F10": "**Synchronisation cloud** — emportez vos réglages et vos signets d’un téléphone à l’autre",
+  "Help_Premium_Step1": "**Étape 1 — Voyez ce qui est inclus.** Ouvrez Obtenir Premium pour passer en revue tout ce qu’apporte un abonnement.",
+  "Help_Premium_Step2": "**Étape 2 — Choisissez votre formule.** Abonnez-vous directement dans l’application — **$4.99/mois** ou **$24.99/an**."
+}

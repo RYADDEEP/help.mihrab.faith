@@ -1,0 +1,72 @@
+{
+  "Help_Site_Title": "Mihrab",
+  "Help_Site_Subtitle": "Bantuan & Panduan Pengguna",
+  "Help_Lang_Label": "Bahasa",
+  "Help_Footer_Note": "Ibadah didahulukan.",
+
+  "Help_Nav_Home": "Laman Utama",
+  "Help_Nav_Getting": "Bermula",
+  "Help_Nav_Prayer": "Waktu Solat",
+  "Help_Nav_Quran": "Al-Quran",
+  "Help_Nav_Adhkar": "Zikir",
+  "Help_Nav_Qibla": "Kiblat & Tasbih",
+  "Help_Nav_Premium": "Premium",
+
+  "Help_Prev": "Sebelumnya",
+  "Help_Next": "Seterusnya",
+
+  "Help_Ayah_Meaning": "Dan tetaplah memberi peringatan, kerana sesungguhnya peringatan itu mendatangkan faedah kepada orang-orang yang beriman.",
+  "Help_Ayah_Ref": "Al-Quran 51:55",
+
+  "Help_Home_Heading": "Mihrab",
+  "Help_Home_P1": "*Mihrab* ialah ceruk di masjid yang menandakan arah solat — tempat tenang seorang hamba berdiri menghadap Tuhannya. Kami menamakan aplikasi ini dengannya kerana itulah yang kami harapkan ia menjadi buat anda: sebuah tempat kecil yang teguh, yang mengembalikan hari anda kepada solat.",
+  "Help_Home_P2": "Mihrab memastikan lima solat anda sentiasa kelihatan, meletakkan Al-Quran di tangan anda, menunjukkan arah Kiblat, dan mendekatkan zikir pagi dan petang — dengan tenang, indah, tanpa bising.",
+  "Help_Home_P3": "**Ibadah didahulukan.** Mihrab dibina supaya teknologi kekal di latar belakang dan ibadah kekal di hadapan. Tiada kekusutan, tiada tekanan, tiada helah untuk membuat anda terus menatal. Sekadar teman lembut bagi kehidupan yang penuh solat.",
+  "Help_Home_P4": "**Ia mengingatkan dengan kata-kata, bukan paksaan.** Mihrab tidak akan sekali-kali membisukan telefon anda, mengunci anda, atau mengawal hari anda. Satu peringatan ditawarkan; apa yang anda lakukan dengannya adalah urusan antara anda dengan Allah.",
+  "Help_Home_P5": "Mihrab turut membawakan untuk anda sebuah Nama Allah yang indah untuk direnung setiap hari, doa harian, dan kalendar Hijrah — sentuhan kecil untuk mendekatkan zikir.",
+
+  "Help_Getting_Heading": "Bermula",
+  "Help_Getting_Sub": "Buka Mihrab dan sediakan hari solat anda.",
+  "Help_Getting_Step1": "**Langkah 1 — Benarkan lokasi.** Buka Mihrab dan benarkan akses lokasi, supaya waktu solat anda tepat dengan tempat anda berada.",
+  "Help_Getting_Step2": "**Langkah 2 — Pilih kaedah pengiraan anda.** Tetapkan kaedah pengiraan yang digunakan komuniti anda, dan mazhab fiqh anda untuk Asar — Piawai (Syafii) atau Hanafi.",
+  "Help_Getting_Step3": "**Langkah 3 — Laman solat anda.** Itu sahaja. Skrin utama anda kini memaparkan solat seterusnya, kira detik, dan keseluruhan hari anda.",
+
+  "Help_Prayer_Heading": "Waktu Solat",
+  "Help_Prayer_Sub": "Lima solat harian anda, sentiasa kelihatan.",
+  "Help_Prayer_Intro": "Mihrab memastikan Subuh, Zuhur, Asar, Maghrib, dan Isyak sentiasa di hadapan anda, bersama saat setiap satunya bermula.",
+  "Help_Prayer_Step1": "**Langkah 1 — Kelima-lima solat.** Skrin solat anda menyenaraikan setiap solat dengan waktunya.",
+  "Help_Prayer_Step2": "**Langkah 2 — Kira detik ke solat seterusnya.** Di bahagian atas, kira detik menunjukkan berapa lama lagi sebelum solat seterusnya — supaya anda tidak pernah terlepas pandang.",
+
+  "Help_Quran_Heading": "Al-Quran",
+  "Help_Quran_Sub": "Baca dan dengar Kitab Allah.",
+  "Help_Quran_Step1": "**Langkah 1 — Semak imbas surah.** Buka Al-Quran dan semak imbas kesemua 114 surah.",
+  "Help_Quran_Step2": "**Langkah 2 — Baca dan dengar.** Ketik sesuatu surah untuk membuka pembaca. Tekan main untuk mendengar, dan hidupkan terjemahan dalam bahasa anda di sebelah teks Arab.",
+  "Help_Quran_Step3": "**Langkah 3 — Pilih qari.** Ketik nama qari untuk memilih suara. Tiga qari yang dikasihi — Mishary Alafasy, Abdul Basit, dan As-Sudais — tersedia secara percuma; perpustakaan penuh lapan belas qari terbuka dengan Premium.",
+
+  "Help_Adhkar_Heading": "Zikir (Aurad)",
+  "Help_Adhkar_Sub": "Dekatkan zikir pagi dan petang.",
+  "Help_Adhkar_Step1": "**Langkah 1 — Zikir pagi.** Buka Aurad Pagi dan bacalah zikir-zikir yang diambil daripada sumber yang sahih.",
+  "Help_Adhkar_Step2": "**Langkah 2 — Zikir petang.** Pada waktu petang, buka Aurad Petang dengan cara yang sama.",
+  "Help_Adhkar_Note": "Pagi dan petang adalah percuma. Premium membuka keseluruhan koleksi Aurad.",
+
+  "Help_Qibla_Heading": "Kiblat & Tasbih",
+  "Help_Qibla_Sub": "Hadap arah yang betul, dan hitung zikir anda.",
+  "Help_Qibla_Step1": "**Langkah 1 — Cari Kiblat.** Buka Kiblat, pegang telefon anda secara rata, dan kompas akan menghalakan anda ke Kaabah di Makkah.",
+  "Help_Qibla_Step2": "**Langkah 2 — Hitung dengan Tasbih.** Buka pembilang Tasbih, ketik untuk mengira zikir anda, dan tetapkan semula apabila anda menyelesaikan satu pusingan.",
+
+  "Help_Premium_Heading": "Mihrab Premium",
+  "Help_Premium_Sub": "Langganan pilihan yang memperdalam pengalaman.",
+  "Help_Premium_Intro": "Semua di atas adalah percuma. Premium menambah kedalaman bagi yang menginginkannya:",
+  "Help_Premium_F1": "**Perpustakaan qari penuh** — kesemua lapan belas qari",
+  "Help_Premium_F2": "**99 Nama lengkap** — semak imbas dan pelajari setiap nama",
+  "Help_Premium_F3": "**Setiap koleksi Aurad** — set penuh zikir harian",
+  "Help_Premium_F4": "**Tanpa iklan** — aplikasi yang bersih, bebas gangguan",
+  "Help_Premium_F5": "**Tema eksklusif** — rupa indah untuk menjadikan Mihrab milik anda",
+  "Help_Premium_F6": "**Enam suara azan** — pilih laungan azan yang anda gemari",
+  "Help_Premium_F7": "**Pemberitahuan pintar** — peringatan solat yang teliti",
+  "Help_Premium_F8": "**Amaran getaran** — sentuhan senyap apabila bunyi tidak sesuai",
+  "Help_Premium_F9": "**Penanda buku tanpa had** — simpan setiap ayat yang ingin anda kunjungi semula",
+  "Help_Premium_F10": "**Penyegerakan awan** — bawa tetapan dan penanda buku anda merentas telefon anda",
+  "Help_Premium_Step1": "**Langkah 1 — Lihat apa yang disertakan.** Buka Dapatkan Premium untuk menyemak segala yang ditambah oleh langganan.",
+  "Help_Premium_Step2": "**Langkah 2 — Pilih pelan anda.** Langgan terus di dalam aplikasi — **$4.99/bulan** atau **$24.99/tahun**."
+}

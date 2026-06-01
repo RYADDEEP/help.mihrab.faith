@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+/* ── Mihrab Help — LIGHT theme tokens ──────────────────────────────────
+   Dark ink on near-white paper, with gold accents. The app's green
+   (#145240) is deliberately NOT used anywhere on this public guide. */
+@theme {
+  --color-ink: #1a1a1a;
+  --color-paper: #fafafa;
+  --color-gold: #d4a537;
+  --color-muted: #5c5c5c;
+  --color-line: #ebe7df;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Arabic', sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  line-height: 1.65;
+}
+
+/* The verbatim Qur'anic ayah — give it room to breathe and render in a
+   serif/uthmani-friendly stack at a larger size. */
+.ayah-arabic {
+  font-size: 1.6rem;
+  line-height: 2.1;
+  font-family: 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+}
+
+::selection {
+  background: rgba(212, 165, 55, 0.25);
+}
